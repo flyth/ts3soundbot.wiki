@@ -3,9 +3,9 @@
 Go to a directory of your choice and download the package.
 Let's assume that you're going to install the bot to `/opt/ts3soundboard`.
 
-	cd /opt
-    wget <theurlyougotfromtheauthor>
-    tar -xjf <thefileyoujustdownloaded>
+    cd /opt
+    wget http://frie.se/ts3bot/ts3soundboardbot-0.9.5.tar.bz2
+    tar -xjf ts3soundboardbot-0.9.5.tar.bz2
     cd /opt/ts3soundboard
 
 Now you need to download the TeamSpeak 3 Client and **install it**.

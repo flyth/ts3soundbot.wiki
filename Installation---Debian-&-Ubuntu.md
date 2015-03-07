@@ -28,7 +28,7 @@ Close the editor (Ctrl+O, Enter, Ctrl+X).
 
 Now install several dependencies:
 
-	sudo apt-get install libev4 x11vnc xinit xvfb libxcursor1
+	sudo apt-get install x11vnc xinit xvfb libxcursor1
 
 On debian you might as well have to install
 

@@ -61,11 +61,3 @@ Start the bot
 > The bot will launch the TS3Client once and shut it down immediately. This is normal behavior, as this creates an initial configuration for the client. If you want to actually launch the bot, you'll have to do that from within the frontend.
 
 Login at http://yourip:8087/ with default user **admin** and password **foobar**.
-
-## Solving Problems / Bug reporting
-
-Edit the config.ini-file and add
-
-	LogLevel=10
-    
-That should give more verbose output when running the bot. If you cannot fix the issue by yourself, make sure to include the log with LogLevel set to 10 to the report / ticket. Thanks :)

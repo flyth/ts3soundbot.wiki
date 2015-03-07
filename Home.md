@@ -1,0 +1,1 @@
+Welcome to the TS3Soundboard Bot Wiki!

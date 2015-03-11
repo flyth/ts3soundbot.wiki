@@ -19,8 +19,7 @@ class Bot {
 		$ch = curl_init();
 		curl_setopt_array($ch, array(
 			CURLOPT_URL => 'http://'.$this->botHost.':'.$this->botPort.'/api/v1/botId',
-			CURLOPT_RETURNTRANSFER => 1,
-			CURLOPT_HEADER => 1
+			CURLOPT_RETURNTRANSFER => 1
 		));
 		$data = curl_exec($ch);
 		curl_close($ch);

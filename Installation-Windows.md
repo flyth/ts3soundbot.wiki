@@ -1,6 +1,6 @@
 	This will only work on Windows 64bit with a 64bit TeamSpeak Client.
 
-Just use the installer, it should perform all the necessary actions for you. If you run into any problem, please create an issue.
+Just use the installer, it should perform all the necessary actions for you. If you run into any problem, please create an issue. There should be a shortcut on the Desktop. After you have started the bot, open http://127.0.0.1:8087 in your browser.
 
 > The following content is deprecated. Please use the installer.
 

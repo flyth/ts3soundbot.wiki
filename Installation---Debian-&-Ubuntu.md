@@ -1,5 +1,7 @@
 	Keep in mind: This software is highly experimental.
 
+If you're speaking German, there's also a great step-by-step video tutorial by TS-Coach available [here](https://www.youtube.com/watch?v=hew9XPG6Vbc).
+
 Go to a directory of your choice and download the package.
 Let's assume that you're going to install the bot to `/opt/ts3soundboard`.
 

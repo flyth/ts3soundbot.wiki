@@ -2,6 +2,14 @@
 
 If you're speaking German, there's also a great step-by-step video tutorial by TS-Coach available [here](https://www.youtube.com/watch?v=hew9XPG6Vbc).
 
+Let's start by installing several dependencies:
+
+	$ sudo apt-get install x11vnc xinit xvfb libxcursor1 ca-certificates
+
+On debian you might as well have to install
+
+	$ apt-get install libglib2.0-0
+
 Go to a directory of your choice and download the package.
 Let's assume that you're going to install the bot to `/opt/ts3soundboard`.
 
@@ -27,14 +35,6 @@ Make sure that the TS3Path is correct:
 	TS3Path = "/opt/ts3soundboard/TeamSpeak3-Client-linux_amd64/ts3client_linux_amd64"
     
 Close the editor (Ctrl+O, Enter, Ctrl+X).
-
-Now install several dependencies:
-
-	$ sudo apt-get install x11vnc xinit xvfb libxcursor1 ca-certificates
-
-On debian you might as well have to install
-
-	$ apt-get install libglib2.0-0
 
 And finally copy the plugin to the plugins-directory of the TeamSpeak-Installation
 

@@ -10,12 +10,18 @@ On debian you might as well have to install
 
 	$ apt-get install libglib2.0-0
 
-Go to a directory of your choice and download the package.
-Let's assume that you're going to install the bot to `/opt/ts3soundboard`.
+Let's assume that you're going to install the bot to `/opt/ts3soundboard` and are using the user `bot` with the group `bot`. You should be running all commands as this user.
 
 	$ cd /opt
-	$ wget https://frie.se/ts3bot/ts3soundboardbot-0.9.5.tar.bz2
-	$ tar -xjf ts3soundboardbot-0.9.5.tar.bz2
+	$ sudo wget https://frie.se/ts3bot/ts3soundboardbot-0.9.5.tar.bz2
+	$ sudo tar -xjf ts3soundboardbot-0.9.5.tar.bz2
+
+If you're running the bot under another user than root (and that's highly recommended), you need to change the ownership of the bot directory to that user now.
+
+        $ sudo chown -R bot:bot /opt/ts3soundboard
+
+(If you're using another user/group than "bot", replace bot:bot with <yourusername>:<yourusergroup>)
+
 	$ cd /opt/ts3soundboard
 
 Now you need to download the TeamSpeak 3 Client and **install it**.
@@ -30,7 +36,7 @@ Now you need to configure the ini-File of the bot to match your directories.
 
 	$ nano config.ini
     
-Make sure that the TS3Path is correct:
+Make sure that the TS3Path is correct (if you followed this tutorial step by step, it should already match):
 
 	TS3Path = "/opt/ts3soundboard/TeamSpeak3-Client-linux_amd64/ts3client_linux_amd64"
     
@@ -40,7 +46,7 @@ And finally copy the plugin to the plugins-directory of the TeamSpeak-Installati
 
 	$ cp libsoundbot_plugin.so /opt/ts3soundboard/TeamSpeak3-Client-linux_amd64/plugins
     
-Just to make sure
+Just to make sure that the bot is executable, enter
 
 	$ chmod 0755 ts3bot
 
@@ -58,11 +64,17 @@ Start the bot
 	$ cd /opt/ts3soundboard
 	$ xinit /opt/ts3soundboard/ts3bot -- /usr/bin/Xvfb :1 -screen 0 800x600x16 -ac
 
-(You might have to add your locale like `LC_ALL="en_US.UTF-8"` in front of that command if the TS-Client doesn't start up later on.)
-
 > The bot will launch the TS3Client once and shut it down immediately. This is normal behavior, as this creates an initial configuration for the client. If you want to actually launch the bot, you'll have to do that from within the frontend.
 
-Login at http://yourip:8087/ with default user **admin** and password **foobar**.
+Now login at http://yourip:8087/ with default user **admin** and password **foobar**.
+
+## Troubleshooting
+
+If the bot doesn't connect and you only see a "INFO TSClient quit" every time you try to start the bot **via the webinterface**, you might need to set your locale info manually when starting up the bot. Try to start it with
+
+        $ LC_ALL="en_US.UTF-8" xinit /opt/ts3soundboard/ts3bot -- /usr/bin/Xvfb :1 -screen 0 800x600x16 -ac
+
+Exchange **en_US.UTF-8** to whatever locale you're using.
 
 ## Starting in a `screen`
 

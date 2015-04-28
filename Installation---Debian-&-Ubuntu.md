@@ -18,7 +18,7 @@ Let's assume that you're going to install the bot to `/opt/ts3soundboard` and ar
 
 If you're running the bot under another user than root (and that's highly recommended), you need to change the ownership of the bot directory to that user now.
 
-        $ sudo chown -R bot:bot /opt/ts3soundboard
+	$ sudo chown -R bot:bot /opt/ts3soundboard
 
 (If you're using another user/group than "bot", replace bot:bot with <yourusername>:<yourusergroup>)
 
@@ -72,7 +72,7 @@ Now login at http://yourip:8087/ with default user **admin** and password **foob
 
 If the bot doesn't connect and you only see a "INFO TSClient quit" every time you try to start the bot **via the webinterface**, you might need to set your locale info manually when starting up the bot. Try to start it with
 
-        $ LC_ALL="en_US.UTF-8" xinit /opt/ts3soundboard/ts3bot -- /usr/bin/Xvfb :1 -screen 0 800x600x16 -ac
+	$ LC_ALL="en_US.UTF-8" xinit /opt/ts3soundboard/ts3bot -- /usr/bin/Xvfb :1 -screen 0 800x600x16 -ac
 
 Exchange **en_US.UTF-8** to whatever locale you're using.
 

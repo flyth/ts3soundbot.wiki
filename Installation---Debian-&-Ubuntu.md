@@ -76,6 +76,10 @@ If the bot doesn't connect and you only see a "INFO TSClient quit" every time yo
 
 Exchange **en_US.UTF-8** to whatever locale you're using.
 
+If that still doesn't help, try to manually start a TS client instance and see if that reports something useful:
+
+	$ xinit /opt/ts3soundboard/TeamSpeak3-Client-linux_amd64/ts3client_linux_amd64 -- /usr/bin/Xvfb :1 -screen 0 800x600x16 -ac
+
 ## Starting in a `screen`
 
 If you want the bot to not shutdown when you close the connection to your server, you might want to use the tool `screen` or an init-script for your distribution (those have not yet been written).

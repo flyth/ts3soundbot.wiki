@@ -20,7 +20,7 @@ If you're running the bot under another user than root (and that's highly recomm
 
 	$ sudo chown -R bot:bot /opt/ts3soundboard
 
-(If you're using another user/group than "bot", replace bot:bot with <yourusername>:<yourusergroup>)
+(If you're using another user/group than "bot", replace bot:bot with **yourusername:<yourusergroup**)
 
 	$ cd /opt/ts3soundboard
 

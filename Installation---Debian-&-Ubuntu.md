@@ -17,7 +17,7 @@ Let's assume that you're going to install the bot to `/opt/ts3soundboard` and ar
 
 If that command results in SSL-Errors, you can **alternatively** try
 
-        $ sudo curl -O https://frie.se/ts3bot/sinusbot-0.9.8.tar.bz2
+	$ sudo curl -O https://frie.se/ts3bot/sinusbot-0.9.8.tar.bz2
 
 Next, extract the bot:
 

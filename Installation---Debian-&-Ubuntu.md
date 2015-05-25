@@ -21,7 +21,7 @@ If that command results in SSL-Errors, you can **alternatively** try
 
 Next, extract the bot:
 
-	$ sudo tar -xjf ts3soundboardbot-0.9.5.tar.bz2
+	$ sudo tar -xjf sinusbot-0.9.8.tar.bz2
 
 If you're running the bot under another user than root (and that's highly recommended), you need to change the ownership of the bot directory to that user now.
 

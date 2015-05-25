@@ -24,6 +24,10 @@ Next, extract the bot:
 
 	$ sudo tar -xjf sinusbot-0.9.8.tar.bz2
 
+Copy the configuration (if you haven't started the bot before)
+
+	$ sudo cp config.ini.dist config.ini
+
 If you're running the bot under another user than root (and that's highly recommended), you need to change the ownership of the bot directory to that user now.
 
 	$ sudo chown -R bot:bot /opt/ts3soundboard
@@ -50,7 +54,7 @@ Close the editor (Ctrl+O, Enter, Ctrl+X).
 
 And finally copy the plugin to the plugins-directory of the TeamSpeak-Installation
 
-	$ cp libsoundbot_plugin.so /opt/ts3soundboard/TeamSpeak3-Client-linux_amd64/plugins
+	$ cp plugin/libsoundbot_plugin.so /opt/ts3soundboard/TeamSpeak3-Client-linux_amd64/plugins
     
 Just to make sure that the bot is executable, enter
 

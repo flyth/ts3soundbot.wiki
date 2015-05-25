@@ -13,7 +13,14 @@ On debian you might as well have to install
 Let's assume that you're going to install the bot to `/opt/ts3soundboard` and are using the user `bot` with the group `bot`. You should be running all commands as this user.
 
 	$ cd /opt
-	$ sudo wget https://frie.se/ts3bot/ts3soundboardbot-0.9.5.tar.bz2
+	$ sudo wget https://frie.se/ts3bot/sinusbot-0.9.8.tar.bz2
+
+If that command results in SSL-Errors, you can **alternatively** try
+
+        $ sudo curl -O https://frie.se/ts3bot/sinusbot-0.9.8.tar.bz2
+
+Next, extract the bot:
+
 	$ sudo tar -xjf ts3soundboardbot-0.9.5.tar.bz2
 
 If you're running the bot under another user than root (and that's highly recommended), you need to change the ownership of the bot directory to that user now.

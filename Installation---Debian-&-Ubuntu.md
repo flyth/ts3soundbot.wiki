@@ -12,7 +12,8 @@ On debian you might as well have to install
 
 Let's assume that you're going to install the bot to `/opt/ts3soundboard` and are using the user `bot` with the group `bot`. You should be running all commands as this user.
 
-	$ cd /opt
+	$ sudo mkdir -p /opt/ts3soundboard
+	$ cd /opt/ts3soundboard
 	$ sudo wget https://frie.se/ts3bot/sinusbot-0.9.8.tar.bz2
 
 If that command results in SSL-Errors, you can **alternatively** try
@@ -28,8 +29,6 @@ If you're running the bot under another user than root (and that's highly recomm
 	$ sudo chown -R bot:bot /opt/ts3soundboard
 
 (If you're using another user/group than "bot", replace bot:bot with **yourusername:yourusergroup**)
-
-	$ cd /opt/ts3soundboard
 
 Now you need to download the TeamSpeak 3 Client and **install it**.
 
@@ -72,6 +71,10 @@ Start the bot
 	$ xinit /opt/ts3soundboard/ts3bot -- /usr/bin/Xvfb :1 -screen 0 800x600x16 -ac
 
 > The bot will launch the TS3Client once and shut it down immediately. This is normal behavior, as this creates an initial configuration for the client. If you want to actually launch the bot, you'll have to do that from within the frontend.
+
+If you absolutely need the bot to start as root, use the following command instead. This is however not recommended!
+
+	$ xinit /opt/ts3soundboard/ts3bot -RunningAsRootIsEvilAndIKnowThat -- /usr/bin/Xvfb :1 -screen 0 800x600x16 -ac
 
 Now login at http://yourip:8087/ with default user **admin** and password **foobar**.
 

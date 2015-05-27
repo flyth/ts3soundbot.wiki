@@ -5,6 +5,7 @@ If you're speaking German, there's also a great step-by-step video tutorial by T
 Let's start by installing several dependencies:
 
 	$ sudo apt-get install x11vnc xinit xvfb libxcursor1 ca-certificates bzip2
+	$ sudo update-ca-certificates
 
 On debian you might as well have to install
 

@@ -1,3 +1,8 @@
+Libraries
+* [PHP-Class by mave1993](http://www.mave1993.de/?page_id=147)
+
+---
+
 This is just a quick'n'dirty script to get some information out of the bot. You might want to cache some of the results (botId, token...).
 
 ```php

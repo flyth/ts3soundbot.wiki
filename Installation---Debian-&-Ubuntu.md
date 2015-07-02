@@ -7,7 +7,7 @@ Let's start by installing several dependencies:
 	$ sudo apt-get install x11vnc xinit xvfb libxcursor1 ca-certificates bzip2
 	$ sudo update-ca-certificates
 
-On debian you might as well have to install
+On Debian and some Ubuntu versions you might as well have to install, so at least try
 
 	$ apt-get install libglib2.0-0
 

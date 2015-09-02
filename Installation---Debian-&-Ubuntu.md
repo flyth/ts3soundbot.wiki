@@ -117,9 +117,9 @@ Optional:
 You can create a Shell File with Nano or GEdit(Desktop).
 You need screen for the Shell.
 Now, create the Shell File in the Folder from Musicbot and write in the File:
-	$ screen -S TSMBot xinit /opt/ts3soundboard/ts3bot -- /usr/bin/Xvfb :1 -screen 0 800x600x16 -ac
+`	$ screen -S TSMBot xinit /opt/ts3soundboard/ts3bot -- /usr/bin/Xvfb :1 -screen 0 800x600x16 -ac`
 Save the File and give the File the Permissions with:
-	$ chmod +x Filename.sh
+	`$ chmod +x Filename.sh`
 Run the file.
-	$ ./Filename.sh
-The Bot is running,
+	`$ ./Filename.sh`
+The Bot is running.

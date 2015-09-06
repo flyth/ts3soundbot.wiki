@@ -1,5 +1,5 @@
 Libraries
-* [PHP-Class by mave19923](http://www.mave1993.de/?page_id=147)
+* [PHP-Class by mave1993](http://www.mave1993.de/?page_id=147)
 
 ---
 

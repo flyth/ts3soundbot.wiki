@@ -9,7 +9,7 @@ Let's start by installing several dependencies:
 
 On Debian and some Ubuntu versions you might as well have to install, so at least try
 
-	$ apt-get install libglib2.0-0
+	$ sudo apt-get install libglib2.0-0
 
 Let's assume that you're going to install the bot to `/opt/ts3soundboard` and are using the user `bot` with the group `bot`. You should be running all commands as this user.
 

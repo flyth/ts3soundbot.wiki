@@ -37,9 +37,9 @@ If you're running the bot under another user than root (and that's highly recomm
 
 Now you need to download the TeamSpeak 3 Client and **install it**.
 
-	$ wget http://dl.4players.de/ts/releases/3.0.18.1/TeamSpeak3-Client-linux_amd64-3.0.18.1.run
-	$ chmod 0755 TeamSpeak3-Client-linux_amd64-3.0.18.1.run
-	$ ./TeamSpeak3-Client-linux_amd64-3.0.18.1.run
+	$ wget http://dl.4players.de/ts/releases/3.0.18.2/TeamSpeak3-Client-linux_amd64-3.0.18.2.run
+	$ chmod 0755 TeamSpeak3-Client-linux_amd64-3.0.18.2.run
+	$ ./TeamSpeak3-Client-linux_amd64-3.0.18.2.run
     
 You will need to accept the terms.
 

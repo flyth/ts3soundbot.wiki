@@ -93,7 +93,6 @@ Notes
 
 Starting the bot
 
-	cd /opt/ts3soundboard
 	./sinusbot
 
 Stopping the bot

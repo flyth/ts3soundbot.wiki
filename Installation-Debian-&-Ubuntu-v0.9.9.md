@@ -110,19 +110,15 @@ If that still doesn't help, try to manually start a TS client instance and see i
 
 If you want the bot to not shutdown when you close the connection to your server, you might want to use the tool `screen` or an init-script for your distribution (those have not yet been written).
 
-Run
+You are going to have to install screen to begin with
 
 	apt-get install screen
 
-to install it and then **before** you start the bot, start
+When you have done that, simply start a screen with the following command
 
-	screen -S bot
+	screen -S sinusbot
 
-once (follow the instructions). You can then disconnect from your server and reconnect to the bot session with
-
-	screen -r bot
-
-There are plenty tutorials on screen out there.
+> If you have logged onto your server with root and have switched to the user sinusbot, this command will not work. There are 2 simple ways you can overcome this. One, is you type this command as root then when the screen has opened switch to the user. Two, you simply connect to the server with the username, this option is less convent because if your bot user account has no permission for the server, you will need to log out and back in with root again. The choice is up to you.
 
 #  Optional
 You can create a Shell File with Nano or GEdit(Desktop).

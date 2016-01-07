@@ -1,6 +1,6 @@
 	Keep in mind: This software is highly experimental. It will reach a stable state soon.
 
-**This page was created because I, (TheInnocentKiwi), felt that v0.9.9 changed so much that updating the old page would confuse people.**
+**This page was created because I, (TheInnocentKiwi), felt that v0.9.9 changed so much that updating the old page would confuse people. This page was just copied from the other installation page and improved on.**
 
 If you're speaking German, there's also a great step-by-step video tutorial by TS-Coach available [here](https://www.youtube.com/watch?v=hew9XPG6Vbc).
 

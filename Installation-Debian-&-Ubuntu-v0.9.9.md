@@ -11,7 +11,15 @@ On Debian and some Ubuntu versions you might as well have to install, so at leas
 
 	apt-get install libglib2.0-0
 
-Let's assume that you're going to install the bot to `/opt/ts3soundboard` and are using the user `bot` with the group `bot`. You should be running all commands as this user.
+Let's assume that you're going to install the bot to `/opt/ts3soundboard` and are using the user `sinusbot` with the group `sinusbot`. We will install the bot with root then switch to this user account when running the bot.
+
+You will need to add the user sinusbot to your server, so to do so type the following command.
+
+	adduser sinusbot
+
+You will then be prompted to set a password for the account, do that and then simply press enter when it asks you for the name etc.
+
+Now you will need to install the bot to the server.
 
 	mkdir -p /opt/ts3soundboard
 	cd /opt/ts3soundboard
@@ -29,11 +37,13 @@ Copy the configuration (if you haven't started the bot before)
 
 	cp config.ini.dist config.ini
 
+Now lets add a user for the bot, a good username to use would be sinusbot.
+
 If you're running the bot under another user than root (and that's highly recommended), you need to change the ownership of the bot directory to that user now.
 
-	chown -R bot:bot /opt/ts3soundboard
+	chown -R sinusbot:sinusbot /opt/ts3soundboard
 
-(If you're using another user/group than "bot", replace bot:bot with **yourusername:yourusergroup**)
+(If you're using another user/group than "sinusbot", replace sinusbot:sinusbot with **yourusername:yourusergroup**)
 
 Now you need to download the TeamSpeak 3 Client and **install it**.
 

@@ -94,6 +94,10 @@ Starting the bot
 	cd /opt/ts3soundboard
 	./sinusbot
 
+Stopping the bot
+
+	Ctrl + C
+
 > The bot will launch the TS3Client once and shut it down immediately. This is normal behavior, as this creates an initial configuration for the client. If you want to actually launch the bot, you'll have to do that from within the frontend.
 
 If you absolutely need the bot to start as root, use the following command instead. This is however not recommended!
@@ -125,6 +129,22 @@ You are going to have to install screen to begin with
 When you have done that, simply start a screen with the following command
 
 	screen -S sinusbot
+
+When you have entered the screen, switch to the sinusbot directory
+
+	cd /opt/ts3soundboard
+
+Then start the bot
+
+	./start.sh
+
+To exit out of the screen when you have started the bot, press these keys 
+
+	Ctrl A + D
+
+And to enter the screen again use this command
+
+	screen -r sinusbot
 
 > If you have logged onto your server with root and have switched to the user sinusbot, this command will not work. There are 2 simple ways you can overcome this. One, is you type this command as root then when the screen has opened switch to the user. Two, you simply connect to the server with the username, this option is less convent because if your bot user account has no permission for the server, you will need to log out and back in with root again. The choice is up to you.
 

@@ -81,7 +81,15 @@ Make sure you're using the latest version:
 
 ## Usage
 
-Start the bot
+Notes
+
+> You will need to switch to the user that you have installed the bot on, if you followed the tutorial, this will be 'sinusbot". To do this use the following command.
+
+	su sinusbot
+
+> If you want to keep the bot running when you exit out of the terminal, see below for instruction on how to use sinusbot with screen.
+
+Starting the bot
 
 	cd /opt/ts3soundboard
 	./sinusbot
@@ -132,7 +140,7 @@ Now, create the Shell File in the Folder from Musicbot and write in the File:
 
 Save the File and give the File the Permissions with:
 
-	chmod +x Filename.sh
+	chmod 777 Filename.sh
 
 Run the file.
 

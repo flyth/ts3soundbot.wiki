@@ -1,5 +1,7 @@
 	Keep in mind: This software is highly experimental.
 
+If you wish to install the newer version 0.9.9, please visit [this page] (https://github.com/flyth/ts3soundbot/wiki/Installation-Debian-&-Ubuntu-v0.9.9).
+
 If you're speaking German, there's also a great step-by-step video tutorial by TS-Coach available [here](https://www.youtube.com/watch?v=hew9XPG6Vbc).
 
 Let's start by installing several dependencies:

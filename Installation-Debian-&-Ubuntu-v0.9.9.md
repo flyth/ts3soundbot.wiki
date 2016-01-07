@@ -1,4 +1,4 @@
-	Keep in mind: This software is highly experimental. It will reach a stable state soon, until then enjoy music :)
+	Keep in mind: This software is highly experimental. It will reach a stable state soon.
 
 If you're speaking German, there's also a great step-by-step video tutorial by TS-Coach available [here](https://www.youtube.com/watch?v=hew9XPG6Vbc).
 
@@ -132,10 +132,10 @@ Now, create the Shell File in the Folder from Musicbot and write in the File:
 
 Save the File and give the File the Permissions with:
 
-	`chmod +x Filename.sh`
+	chmod +x Filename.sh
 
 Run the file.
 
-	`./Filename.sh`
+	./Filename.sh
 
 The Bot is running.

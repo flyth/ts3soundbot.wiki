@@ -127,8 +127,8 @@ You need screen for the Shell.
 
 Now, create the Shell File in the Folder from Musicbot and write in the File:
 
-`	cd /opt/ts3soundboard
-	./sinusbot`
+	cd /opt/ts3soundboard
+	./sinusbot
 
 Save the File and give the File the Permissions with:
 

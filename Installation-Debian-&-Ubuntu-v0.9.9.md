@@ -42,6 +42,7 @@ Now you need to download the TeamSpeak 3 Client and **install it**.
 	./TeamSpeak3-Client-linux_amd64-3.0.18.2.run
     
 You will need to accept the terms.
+You do this by pressing enter to scroll through the text or press q to simply go to the end.
 
 Now you need to configure the ini-File of the bot to match your directories.
 

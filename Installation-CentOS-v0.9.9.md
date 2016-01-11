@@ -2,7 +2,7 @@
 
 **This page was created because I, (TheInnocentKiwi), felt that v0.9.9 changed so much that updating the old page would confuse people. This page was just copied from the other installation page and improved on.**
 
-**This guide was created thanks to [Gothics' post](https://forum.sinusbot.com/threads/centos-6-install-guide.388/) on the forums.**
+**This guide was created thanks to [Gothics' post](https://forum.sinusbot.com/threads/centos-6-install-guide.388/) on the forums. And wouldn't exist without it.**
 
 Let's start by installing several dependencies:
 

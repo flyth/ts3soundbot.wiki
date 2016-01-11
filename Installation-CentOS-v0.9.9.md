@@ -116,6 +116,30 @@ If that still doesn't help, try to manually start a TS client instance and see i
 
 	xinit /opt/ts3soundboard/TeamSpeak3-Client-linux_amd64/ts3client_linux_amd64 -- /usr/bin/Xvfb :1 -screen 0 800x600x16 -ac
 
+
+The /lib/libstdc++.so.6: version `GLIBCXX_3.4.15' not found error
+
+Thanks to Gothic from the forums, you can get this error on CentOS where there is no sound. You can follow [his instructions here](https://forum.sinusbot.com/threads/centos-6-install-guide.388/) that should help fix this issue. The following text was translated to English using Google Translate.
+
+Bugfix for "/lib/libstdc++.so.6: version` GLIBCXX_3.4.15 'not found "so that the bot in TS-muted is.
+
+	`wget ftp://gd.tuwien.ac.at/gnu/gcc/releases/gcc-4.6.2/gcc-4.6.2.tar.gz
+	tar xzf gcc-4.6.2.tar.gz
+	cd gcc-4.6.2
+	./contrib/download_prerequisites
+	cd ..
+	mkdir objdir
+	cd objdir
+	$PWD/../gcc-4.6.2/configure --prefix=/opt/gcc-4.6.2`
+make
+make install
+
+After this is done, go to "/opt/gcc-4.6.2/lib64" and there should be found there "libstdc ++. So.6" and "libstdc ++. So.6.0.16".
+
+You must rename the following "/usr/lib64/libstdc++.so.6" on "/usr/lib64/llibstdc++.so.6.backup"
+
+Now Copy the following libs of "/opt/gcc-4.6.2/lib64/libstdc++.so.6" and "/opt/gcc-4.6.2/lib64/libstdc++.so.6.0.16" to "usr / lib64 / "
+
 ## Starting in a `screen`
 
 If you want the bot to not shutdown when you close the connection to your server, you might want to use the tool `screen` or an init-script for your distribution (those have not yet been written).

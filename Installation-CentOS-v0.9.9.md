@@ -10,10 +10,6 @@ Let's start by installing several dependencies:
 	yum install firefox xorg-x11-server-Xvfb x11vnc xinit xvfb libxcursor1 ca-certificates bzip2 curl libglib2.0-0 xorg-x11-server-Xorg vnc-server gnome-desktop xorg-x11-xinit xterm gnome-applets gnome-session gnome-themes gnome-panel gdm firefox dbus-x11 libstdc++-devel.i686 glibc-devel.i686
 youtube-dl
 
-On Debian and some Ubuntu versions you might as well have to install, so at least try
-
-	apt-get install libglib2.0-0
-
 Let's assume that you're going to install the bot to `/opt/ts3soundboard` and are using the user `sinusbot` with the group `sinusbot`. We will install the bot with root then switch to this user account when running the bot.
 
 You will need to add the user sinusbot to your server, so to do so type the following command.

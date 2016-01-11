@@ -123,14 +123,14 @@ Thanks to Gothic from the forums, you can get this error on CentOS where there i
 
 Bugfix for "/lib/libstdc++.so.6: version` GLIBCXX_3.4.15 'not found "so that the bot in TS-muted is.
 
-	`wget ftp://gd.tuwien.ac.at/gnu/gcc/releases/gcc-4.6.2/gcc-4.6.2.tar.gz
+	wget ftp://gd.tuwien.ac.at/gnu/gcc/releases/gcc-4.6.2/gcc-4.6.2.tar.gz
 	tar xzf gcc-4.6.2.tar.gz
 	cd gcc-4.6.2
 	./contrib/download_prerequisites
 	cd ..
 	mkdir objdir
 	cd objdir
-	$PWD/../gcc-4.6.2/configure --prefix=/opt/gcc-4.6.2`
+	$PWD/../gcc-4.6.2/configure --prefix=/opt/gcc-4.6.2
 make
 make install
 

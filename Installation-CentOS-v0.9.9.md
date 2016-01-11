@@ -117,7 +117,7 @@ If that still doesn't help, try to manually start a TS client instance and see i
 	xinit /opt/ts3soundboard/TeamSpeak3-Client-linux_amd64/ts3client_linux_amd64 -- /usr/bin/Xvfb :1 -screen 0 800x600x16 -ac
 
 
-The /lib/libstdc++.so.6: version `GLIBCXX_3.4.15' not found error
+**The /lib/libstdc++.so.6: version `GLIBCXX_3.4.15' not found error**
 
 Thanks to Gothic from the forums, you can get this error on CentOS where there is no sound. You can follow [his instructions here](https://forum.sinusbot.com/threads/centos-6-install-guide.388/) that should help fix this issue. The following text was translated to English using Google Translate.
 

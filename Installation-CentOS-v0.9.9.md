@@ -2,6 +2,8 @@
 
 **This guide was created thanks to [Gothics' post](https://forum.sinusbot.com/threads/centos-6-install-guide.388/) on the forums. And wouldn't exist without it.**
 
+## This guide is untested but should work! Tutorial coming soon!
+
 Let's start by installing several dependencies:
 
 	yum update

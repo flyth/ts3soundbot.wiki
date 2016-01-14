@@ -22,15 +22,15 @@ Now you will need to install the bot to the server.
 
 	mkdir -p /opt/ts3soundboard
 	cd /opt/ts3soundboard
-	wget https://www.sinusbot.com/pre/sinusbot-0.9.9-8f70ff3.tar.bz2
+	wget https://www.sinusbot.com/pre/sinusbot-0.9.9-98d0cd5.tar.bz2
 
 If that command results in SSL-Errors, you can **alternatively** try
 
-	curl -O https://www.sinusbot.com/pre/sinusbot-0.9.9-8f70ff3.tar.bz2
+	curl -O https://www.sinusbot.com/pre/sinusbot-0.9.9-98d0cd5.tar.bz2
 
 Next, extract the bot:
 
-	tar -xjf sinusbot-0.9.9-8f70ff3.tar.bz2
+	tar -xjf sinusbot-0.9.9-98d0cd5.tar.bz2
 
 Copy the configuration (if you haven't started the bot before)
 

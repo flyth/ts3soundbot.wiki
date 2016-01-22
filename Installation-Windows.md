@@ -4,7 +4,7 @@ Just use the installer, it should perform all the necessary actions for you. If 
 
 The default username / password is: admin / foobar
 
-**To use youtube-dl with the bot, copy it into the sinusbot root directory after downloading it from here http://youtube-dl.org/ and then click youtube-dl.exe. Then edit your config.ini and YoutubeDLPath = "" to YoutubeDLPath = "youtube-dl.exe".
+**To use youtube-dl with the bot, copy it into the sinusbot root directory after downloading it from here http://youtube-dl.org/ and then click youtube-dl.exe. Then edit your config.ini and YoutubeDLPath = "" to YoutubeDLPath = "youtube-dl.exe".**
 
 ---
 

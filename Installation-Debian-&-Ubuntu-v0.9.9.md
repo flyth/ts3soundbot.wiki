@@ -6,7 +6,7 @@ If you're speaking German, there's also a great step-by-step video tutorial by T
 
 Let's start by installing several dependencies:
 
-	apt-get install x11vnc xvfb libxcursor1 ca-certificates bzip2
+	apt-get install x11vnc xvfb libxcursor1 ca-certificates bzip2 -y
 	update-ca-certificates
 
 On Debian and some Ubuntu versions you might as well have to install, so at least try

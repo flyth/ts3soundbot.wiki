@@ -132,6 +132,6 @@ Save the File and give the File the Permissions with:
 
 Run the file.
 
-	`$ ./Filename.sh`
+	`$ ./filename.sh`
 
 The Bot is running.

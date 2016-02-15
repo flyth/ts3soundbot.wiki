@@ -29,7 +29,7 @@ Now you will need to install the bot to the server.
 
 If that command results in SSL-Errors, you can **alternatively** try
 
-	curl -O https://www.sinusbot.com/pre/sinusbot-0.9.9-98d0cd5.tar.bz2
+	curl -O https://www.sinusbot.com/pre/sinusbot-0.9.10-e1fdee3.tar.bz2
 
 Next, extract the bot:
 

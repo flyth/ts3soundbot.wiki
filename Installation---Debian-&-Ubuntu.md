@@ -74,7 +74,7 @@ Just to make sure that the bot is executable, enter
 
 Make sure you're using the latest version:
 
-	cd /opt/ts3bot
+	cd /opt/ts3soundboard
 	wget https://www.sinusbot.com/pre/sinusbot-0.9.11-ee30ef7.tar.bz2
 	tar -xjvf sinusbot-0.9.11-ee30ef7.tar.bz2
 

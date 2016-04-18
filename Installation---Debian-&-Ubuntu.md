@@ -2,6 +2,8 @@
 
 If you're speaking German, there's also a great step-by-step video tutorial by TS-Coach available [here](https://www.youtube.com/watch?v=hew9XPG6Vbc).
 
+Also if you want a easy and fast installation with every extensions like YT-DL you could also use this [installer] (https://forum.sinusbot.com/resources/sinusbot-installer-script.58/).
+
 Let's start by installing several dependencies:
 
 	apt-get install x11vnc xvfb libxcursor1 ca-certificates bzip2 -y

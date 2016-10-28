@@ -1,6 +1,6 @@
 	Keep in mind: This software is highly experimental.
 
-If you wish to install the newer version 0.9.9, please visit [this page] (https://github.com/flyth/ts3soundbot/wiki/Installation---Debian-&-Ubuntu).
+**If you wish to install the newer version 0.9.9, please visit [this page] (https://github.com/flyth/ts3soundbot/wiki/Installation---Debian-&-Ubuntu).**
 
 There is a [video here](https://www.youtube.com/watch?v=54hGDTuDygk) showing you how to do the steps below if you find following videos easier.
 

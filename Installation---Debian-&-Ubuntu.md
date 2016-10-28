@@ -1,8 +1,6 @@
 	Keep in mind: This software is highly experimental. It will reach a stable state soon.
 
-If you're speaking German, there's also a great step-by-step video tutorial by TS-Coach available [here](https://www.youtube.com/watch?v=hew9XPG6Vbc).
-
-Also if you want a easy and fast installation with every extensions like YT-DL you could also use this [installer] (https://forum.sinusbot.com/resources/sinusbot-installer-script.58/).
+**If you are new to Linux and/or wish to have everything installed for you in a more convenient way, we encourage you to use the [Install Script](https://forum.sinusbot.com/resources/sinusbot-installer-script.58/).**
 
 Let's start by installing several dependencies:
 

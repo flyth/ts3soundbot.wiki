@@ -23,15 +23,15 @@ Now you will need to install the bot to the server.
 
 	mkdir -p /opt/ts3soundboard
 	cd /opt/ts3soundboard
-	wget https://www.sinusbot.com/pre/sinusbot-0.9.12.2-58b509d.tar.bz2
+	wget https://www.sinusbot.com/dl/sinusbot-beta.tar.bz2
 
 If that command results in SSL-Errors, you can **alternatively** try
 
-	curl -O https://www.sinusbot.com/pre/sinusbot-0.9.12.2-58b509d.tar.bz2
+	curl -O https://www.sinusbot.com/dl/sinusbot-beta.tar.bz2
 
 Next, extract the bot:
 
-	tar -xjf sinusbot-0.9.12.2-58b509d.tar.bz2
+	tar -xjf sinusbot-beta.tar.bz2
 
 Copy the configuration (if you haven't started the bot before)
 
@@ -75,8 +75,8 @@ Just to make sure that the bot is executable, enter
 Make sure you're using the latest version:
 
 	cd /opt/ts3soundboard
-	wget https://www.sinusbot.com/pre/sinusbot-0.9.12.2-58b509d.tar.bz2
-	tar -xjvf sinusbot-0.9.12.2-58b509d.tar.bz2
+	wget https://www.sinusbot.com/dl/sinusbot-beta.tar.bz2
+	tar -xjvf sinusbot-beta.tar.bz2
 	cp plugin/libsoundbot_plugin.so /opt/ts3soundboard/TeamSpeak3-Client-linux_amd64/plugins
 
 ## Usage

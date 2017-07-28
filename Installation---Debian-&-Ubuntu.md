@@ -6,6 +6,8 @@
 
 > Please do NOT use this guide anymore for newer versions of the bot.
 
+***
+
 Let's start by installing several dependencies:
 
 	apt-get install x11vnc xvfb libxcursor1 ca-certificates bzip2 -y

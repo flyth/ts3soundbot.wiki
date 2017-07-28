@@ -2,6 +2,10 @@
 
 **If you are new to Linux and/or wish to have everything installed for you in a more convenient way, we encourage you to use the [Install Script](https://forum.sinusbot.com/resources/sinusbot-installer-script.58/).**
 
+**An up to date version of this guide is available [here](https://wiki.sinusbot.com/en:guides:installation:linux).**
+
+> Please do NOT use this guide anymore for newer versions of the bot.
+
 Let's start by installing several dependencies:
 
 	apt-get install x11vnc xvfb libxcursor1 ca-certificates bzip2 -y
@@ -98,10 +102,6 @@ Stopping the bot
 	Ctrl + C
 
 > The bot will launch the TS3Client once and shut it down immediately. This is normal behavior, as this creates an initial configuration for the client. If you want to actually launch the bot, you'll have to do that from within the frontend.
-
-If you absolutely need the bot to start as root, use the following command instead. This is however not recommended!
-
-	./sinusbot -RunningAsRootIsEvilAndIKnowThat
 
 Now login at http://yourip:8087/ with default user **admin** and password **foobar**.
 

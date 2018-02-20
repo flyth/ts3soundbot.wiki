@@ -1,1 +1,1 @@
-**Version 0.9.8 is outdated! If you wish to install the newer version 0.9.9, please visit [this page] (https://github.com/flyth/ts3soundbot/wiki/Installation---Debian-&-Ubuntu).**
+**Version 0.9.8 is outdated! If you wish to install the newer version 0.9.9, please visit [this page](https://wiki.sinusbot.com/en:guides:installation:linux).**
